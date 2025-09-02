@@ -1,0 +1,114 @@
+<!DOCTYPE html> 
+
+ <html lang ="pt-br"> 
+
+<head> 
+
+<meta charset="utf-8"> 
+
+<title>OLA MUNDO</title> 
+
+</head> 
+
+  
+
+<body> 
+
+<h1>OLÁ MUNDO!</h1> 
+
+<p>Minha primeira página<br> 
+
+web</p> 
+
+<img src="https://www.icegif.com/wp-content/uploads/icegif-1157.gif" 
+
+alt="foto qualquer"> 
+
+<ol> 
+
+  <li>PRIMEIRO ITEM</li> 
+
+  <li>SEGUNDO ITEM</li> 
+
+  <li>TERCEIRO ITEM</li> 
+
+</ol> 
+
+  
+
+  <ul> 
+
+   <li> ITEM A</li> 
+
+   <li> ITEM B</li> 
+
+</ul>  
+
+ 
+
+<table> 
+
+  <thead> 
+
+     <tr> 
+
+       <th>Nome</th> 
+
+       <th>Idade</th> 
+
+       <th>Cidade</th> 
+
+     </tr> 
+
+  </thead> 
+
+  <tbody>  
+
+      <tr> 
+
+<td>Ana</td> 
+
+        <td>20</td> 
+
+        <td>Recife</td> 
+
+      </tr> 
+
+      <tr> 
+
+<td>Anderson</td> 
+
+        <td>19</td> 
+
+        <td>Olinda</td> 
+
+      </tr> 
+
+      <tr> 
+
+<td>Carlos</td> 
+
+        <td>31</td> 
+
+        <td>Salvador</td> 
+
+      </tr> 
+
+    </tbody> 
+
+  </table> 
+
+<br> 
+
+ 
+  <form> 
+
+   <lable for="nome">Nome:</table> 
+
+   <input type="text" name="nome" required> 
+
+<br> 
+
+<br> 
+
+   <label for="email">Email:</label> 
